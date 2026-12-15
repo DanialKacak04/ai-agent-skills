@@ -2,6 +2,8 @@
 
 This matrix maps the thirteen disciplines named in the correction brief. The earlier request available for comparison starts at section 14, so the original section titles, numbering, and any additional subrequirements remain unverified. The baseline is the first draft PR commit, `b76130b`.
 
+**Accepted deviation in 1.0.0.** The requested thirteen-reference structure is consolidated into seven task-focused references. The concise [skill entrypoint](SKILL.md) routes to the relevant modules, and the matrix maps all thirteen named disciplines to their guidance. The validation limits below still apply.
+
 **Complete** means the cited source gives actionable guidance for the listed discipline. **Partial** means the source touches the discipline but omits a requested part. **Missing** means the source lacks discipline-specific guidance. These are documentation coverage ratings. Runtime evidence is listed separately.
 
 | Discipline | Baseline | Revised | Source and coverage |
