@@ -6,7 +6,7 @@ Install and run the reporting skill using its [operator guide](skills/profession
 
 ## UI/UX Designer
 
-Use [UI/UX Designer](skills/ui-ux-designer/SKILL.md) to plan and review product interfaces. It covers research synthesis, journeys and navigation, interaction and visual design, responsive layouts, accessibility, design systems, prototypes, and developer handoff.
+Use [UI/UX Designer](skills/ui-ux-designer/SKILL.md) to plan and review product interfaces. It covers research synthesis, journeys and navigation, interaction and visual design, typography, responsive layouts, accessibility, design systems, dashboards, data visualization, and developer handoff. See the [requirement matrix](skills/ui-ux-designer/REQUIREMENTS.md) for coverage and synthetic validation.
 
 ### Install for all Codex projects
 

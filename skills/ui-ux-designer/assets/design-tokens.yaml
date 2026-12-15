@@ -1,0 +1,21 @@
+# Starter role map. Bind aliases to existing project values for each theme or mode.
+semantic:
+  color:
+    surface: "{palette.neutral.canvas}"
+    text: "{palette.neutral.foreground}"
+    action-background: "{palette.brand.action}"
+    action-text: "{palette.brand.on-action}"
+    danger-background: "{palette.status.danger}"
+    danger-text: "{palette.status.on-danger}"
+    focus-ring: "{palette.focus.outline}"
+  typography:
+    body: "{type.body}"
+    heading: "{type.heading}"
+    data: "{type.data}"
+  spacing:
+    related-items: "{space.compact}"
+    between-sections: "{space.large}"
+  motion:
+    feedback-duration: "{time.short}"
+    reduced-feedback-duration: "{time.instant}"
+# Map product components to semantic roles. Verify paired colors and focus in every used state.
