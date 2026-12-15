@@ -1,0 +1,4 @@
+interface:
+  display_name: "UI/UX Designer"
+  short_description: "Design and review accessible product interfaces"
+  default_prompt: "Use $ui-ux-designer to review this onboarding flow and prioritize improvements."

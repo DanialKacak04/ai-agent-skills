@@ -1,5 +1,9 @@
 # Collection changelog
 
+## 2026-12-15
+
+- Added UI/UX Designer with focused references for discovery, interaction, accessibility, and design systems, plus a tool-neutral handoff template. Documented installation and invocation in the collection README.
+
 ## 2026-12-08
 
 - Added the first maintained skill under `skills/`. Professional Documentation includes report generation, evidence and navigation checks, sample fixtures and a restrained A4 design system.
