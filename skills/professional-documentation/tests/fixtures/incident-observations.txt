@@ -1,0 +1,4 @@
+SYNTHETIC SAMPLE ONLY
+UTC+08:00
+10:00 failures begin; 10:02 probe marks dependency unavailable; 10:07 successes resume after dependency recovers.
+This is a staging-only synthetic record. The initiating condition is unknown.

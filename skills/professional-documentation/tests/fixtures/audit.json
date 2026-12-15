@@ -1,0 +1,247 @@
+{
+  "metadata": {
+    "title": "Infrastructure Audit Report",
+    "id": "SAMPLE-INF-001",
+    "project": "Documentation skill acceptance suite",
+    "organization": "Example Engineering Laboratory",
+    "version": "0.1",
+    "status": "Draft",
+    "classification": "Sample • Internal",
+    "created": "2026-12-08",
+    "updated": "2026-12-08"
+  },
+  "sample": true,
+  "revisions": [
+    [
+      "0.1",
+      "2026-12-08",
+      "Initial synthetic draft for document pipeline verification."
+    ]
+  ],
+  "evidence": [
+    {
+      "id": "e-01",
+      "title": "audit-observations.txt",
+      "source": "Synthetic acceptance fixture",
+      "locator": "audit-observations.txt",
+      "timestamp": "2026-12-08T10:00:00+08:00"
+    }
+  ],
+  "sections": [
+    {
+      "id": "summary",
+      "title": "Executive summary",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "This synthetic review covers a three-component request path. It illustrates how inventory, observations and follow-up work can be traced to a local fixture. The first action is to obtain a timed restore record."
+        }
+      ]
+    },
+    {
+      "id": "scope",
+      "title": "Scope and methodology",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "The scope includes one gateway, one application instance and a database in an illustrative staging environment. The inspection consists of comparing the fixture inventory, load observations and record availability. Hardware and software versions are not provided."
+        }
+      ]
+    },
+    {
+      "id": "architecture",
+      "title": "System architecture",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "The example path runs from the gateway to the application and then to the database. See [Figure 1. Synthetic staging request path](#request-path)."
+        },
+        {
+          "type": "figure",
+          "id": "request-path",
+          "caption": "Synthetic staging request path",
+          "alt": "Gateway forwards HTTPS to Application, which queries the Database.",
+          "file": "architecture.png"
+        }
+      ]
+    },
+    {
+      "id": "analysis",
+      "title": "Data analysis",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "The five CPU intervals describe the synthetic run in the evidence snapshot. They do not represent production traffic or establish a capacity limit."
+        },
+        {
+          "type": "figure",
+          "id": "cpu-chart",
+          "caption": "Synthetic application CPU observations",
+          "alt": "A five-interval line chart of application CPU values between 25 and 61 percent.",
+          "file": "cpu.png"
+        }
+      ],
+      "level": 2
+    },
+    {
+      "id": "findings",
+      "title": "Technical findings",
+      "blocks": [
+        {
+          "type": "finding",
+          "text": "The example gateway inventory lists one application target.",
+          "state": "verified",
+          "evidence": [
+            "e-01"
+          ]
+        },
+        {
+          "type": "finding",
+          "text": "The fixture contains no timed database restore, so recovery duration remains unknown.",
+          "state": "unverified",
+          "evidence": [
+            "e-01"
+          ]
+        },
+        {
+          "type": "finding",
+          "text": "Collect a restore timeline in an authorized nonproduction environment, with success criteria and an assigned owner.",
+          "state": "recommendation",
+          "evidence": []
+        }
+      ]
+    },
+    {
+      "id": "risk",
+      "title": "Risk assessment",
+      "blocks": [
+        {
+          "type": "table",
+          "id": "risk-register",
+          "caption": "Synthetic risk register",
+          "columns": [
+            "Risk",
+            "Evidence status",
+            "Next action"
+          ],
+          "rows": [
+            [
+              "R-01 • Recovery time unknown",
+              "Unverified restore duration",
+              "Obtain a timed restore record"
+            ],
+            [
+              "R-02 • Single application target",
+              "Listed in the staging fixture",
+              "Confirm resilience requirements"
+            ]
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "The risk register is in [Table 1. Synthetic risk register](#risk-register). Severity and owners are not provided."
+        }
+      ]
+    },
+    {
+      "id": "recommendations",
+      "title": "Recommendations",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Record the restore trigger, start, service-ready time and validation checks. Review the observed duration against an agreed recovery objective. The fixture contains no approved target or delivery date."
+        }
+      ]
+    },
+    {
+      "id": "inventory",
+      "title": "Component inventory",
+      "blocks": [
+        {
+          "type": "table",
+          "id": "inventory-table",
+          "caption": "Synthetic component register",
+          "columns": [
+            "Component",
+            "Role",
+            "Placement",
+            "Version",
+            "Evidence",
+            "Coverage"
+          ],
+          "rows": [
+            [
+              "Gateway",
+              "Receives test traffic",
+              "Staging",
+              "Not provided",
+              "[Snapshot](#e-01)",
+              "Single target"
+            ],
+            [
+              "Application",
+              "Processes requests",
+              "Staging",
+              "Not provided",
+              "[Snapshot](#e-01)",
+              "Five CPU observations"
+            ],
+            [
+              "Database",
+              "Stores application data",
+              "Staging",
+              "Not provided",
+              "[Snapshot](#e-01)",
+              "No timed restore"
+            ]
+          ]
+        }
+      ],
+      "appendix": true,
+      "landscape": true
+    }
+  ],
+  "abbreviations": [
+    [
+      "CPU",
+      "Central processing unit"
+    ],
+    [
+      "RTO",
+      "Recovery time objective"
+    ]
+  ],
+  "glossary": [
+    [
+      "Recovery time objective",
+      "Target elapsed time for restoring service."
+    ],
+    [
+      "Staging",
+      "A preproduction environment used for testing."
+    ]
+  ],
+  "index": [
+    {
+      "term": "Staging",
+      "targets": [
+        "architecture",
+        "inventory-table"
+      ]
+    },
+    {
+      "term": "Database restore",
+      "targets": [
+        "findings",
+        "recommendations"
+      ]
+    },
+    {
+      "term": "CPU utilisation",
+      "targets": [
+        "cpu-chart"
+      ]
+    }
+  ],
+  "page_total": true
+}

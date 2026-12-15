@@ -1,0 +1,109 @@
+{
+  "metadata": {
+    "title": "Incident Root-Cause Analysis Report",
+    "id": "SAMPLE-INC-001",
+    "project": "Documentation skill acceptance suite",
+    "organization": "Example Engineering Laboratory",
+    "version": "0.1",
+    "status": "Draft",
+    "classification": "Sample • Internal",
+    "created": "2026-12-08",
+    "updated": "2026-12-08"
+  },
+  "sample": true,
+  "revisions": [
+    [
+      "0.1",
+      "2026-12-08",
+      "Initial synthetic draft for document pipeline verification."
+    ]
+  ],
+  "evidence": [
+    {
+      "id": "e-01",
+      "title": "incident-observations.txt",
+      "source": "Synthetic acceptance fixture",
+      "locator": "incident-observations.txt",
+      "timestamp": "2026-12-08T10:00:00+08:00"
+    }
+  ],
+  "sections": [
+    {
+      "id": "impact",
+      "title": "Summary and impact",
+      "blocks": [
+        {
+          "type": "finding",
+          "text": "The synthetic staging request stream returned failures for seven minutes. Customer impact is not applicable to this fixture.",
+          "state": "verified",
+          "evidence": [
+            "e-01"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "timeline",
+      "title": "Timeline",
+      "blocks": [
+        {
+          "type": "table",
+          "id": "timeline-table",
+          "caption": "Illustrative incident timeline (UTC+08:00)",
+          "columns": [
+            "Time",
+            "Event"
+          ],
+          "rows": [
+            [
+              "10:00",
+              "Synthetic request failures begin"
+            ],
+            [
+              "10:02",
+              "Probe report marks dependency unavailable"
+            ],
+            [
+              "10:07",
+              "Requests succeed after the dependency recovers"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "causes",
+      "title": "Contributing conditions",
+      "blocks": [
+        {
+          "type": "finding",
+          "text": "The synthetic probe and request records align with a dependency outage. The underlying reason for the simulated outage is missing.",
+          "state": "unverified",
+          "evidence": [
+            "e-01"
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "The example separates the observed dependency condition from the unresolved initiating cause."
+        }
+      ]
+    },
+    {
+      "id": "follow-up",
+      "title": "Follow-up and verification",
+      "blocks": [
+        {
+          "type": "finding",
+          "text": "Record dependency readiness and agree how to verify alert delivery in a synthetic exercise.",
+          "state": "recommendation",
+          "evidence": []
+        },
+        {
+          "type": "paragraph",
+          "text": "Ownership and due dates are not provided. Close the example action only after attaching the verification record."
+        }
+      ]
+    }
+  ]
+}

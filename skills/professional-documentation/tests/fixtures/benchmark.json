@@ -1,0 +1,83 @@
+{
+  "metadata": {
+    "title": "Docker versus Native WordPress Performance Benchmark Report",
+    "id": "SAMPLE-BEN-001",
+    "project": "Documentation skill acceptance suite",
+    "organization": "Example Engineering Laboratory",
+    "version": "0.1",
+    "status": "Draft",
+    "classification": "Sample • Internal",
+    "created": "2026-12-08",
+    "updated": "2026-12-08"
+  },
+  "sample": true,
+  "revisions": [
+    [
+      "0.1",
+      "2026-12-08",
+      "Initial synthetic draft for document pipeline verification."
+    ]
+  ],
+  "evidence": [
+    {
+      "id": "e-01",
+      "title": "benchmark-observations.csv",
+      "source": "Synthetic acceptance fixture",
+      "locator": "benchmark-observations.csv",
+      "timestamp": "2026-12-08T10:00:00+08:00"
+    }
+  ],
+  "sections": [
+    {
+      "id": "objective",
+      "title": "Objective and limitations",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Compare response-time observations for two illustrative WordPress execution modes. The inputs are synthetic and infer no measured performance difference for a real deployment."
+        }
+      ]
+    },
+    {
+      "id": "method",
+      "title": "Method",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "The fixture represents five paired, independent example runs with a common request route. WordPress version, cache state, instrumentation and host configuration are not provided. A real comparison requires controlled versions, workload, warm-up and load conditions."
+        }
+      ]
+    },
+    {
+      "id": "results",
+      "title": "Synthetic results",
+      "blocks": [
+        {
+          "type": "finding",
+          "text": "The CSV yields a median of 121 ms for the Docker column and 116 ms for the native column. Each column has five observations.",
+          "state": "verified",
+          "evidence": [
+            "e-01"
+          ]
+        },
+        {
+          "type": "figure",
+          "id": "benchmark-chart",
+          "caption": "Synthetic WordPress response time by run",
+          "alt": "Grouped bars compare five example response durations in milliseconds for each mode.",
+          "file": "benchmark.png"
+        }
+      ]
+    },
+    {
+      "id": "interpretation",
+      "title": "Interpretation",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "The difference applies to the supplied example data. Treat the paired values as a report validation fixture and repeat with measured data to support a deployment decision."
+        }
+      ]
+    }
+  ]
+}

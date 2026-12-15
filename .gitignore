@@ -1,0 +1,15 @@
+.venv/
+.build/
+generated/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.mplconfig/
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.pfx
+*.p12

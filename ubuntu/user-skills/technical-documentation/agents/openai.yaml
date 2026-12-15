@@ -1,0 +1,4 @@
+interface:
+  display_name: "Technical Documentation"
+  short_description: "Evidence-based enterprise technical documentation"
+  default_prompt: "Create or update clear, evidence-based technical documentation using the existing project conventions."

@@ -1,0 +1,40 @@
+{
+  "nodes": [
+    {
+      "id": "gateway",
+      "label": "Gateway",
+      "at": [
+        0,
+        0
+      ]
+    },
+    {
+      "id": "application",
+      "label": "Application",
+      "at": [
+        1,
+        0
+      ]
+    },
+    {
+      "id": "database",
+      "label": "Database",
+      "at": [
+        2,
+        0
+      ]
+    }
+  ],
+  "edges": [
+    {
+      "from": "gateway",
+      "to": "application",
+      "label": "HTTPS"
+    },
+    {
+      "from": "application",
+      "to": "database",
+      "label": "SQL"
+    }
+  ]
+}

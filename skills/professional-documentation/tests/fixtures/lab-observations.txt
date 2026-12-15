@@ -1,0 +1,4 @@
+SYNTHETIC SAMPLE ONLY
+2026-12-08T10:00:00+08:00
+Command 100 mm; positions 99 mm, 100 mm, 101 mm.
+Calibration, instrument resolution and tolerance are not provided.

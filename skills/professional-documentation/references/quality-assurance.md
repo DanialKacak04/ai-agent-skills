@@ -1,0 +1,7 @@
+# Release quality assurance
+
+1. Check the important claims against source evidence and mark gaps. Verify versions, units, dates, provenance, finding classification, consistency, duplicates and disclosure risks. Scan raw content and inspect all figures for sensitive data. Automated checks cover structural indicators and known text patterns.
+2. Generate all selected formats from the same revision. Verify internal links and evidence references, metadata, roles, revision history and headings. Open the DOCX and verify editing and fields in the intended application if available.
+3. Run `validate_document.py report.pdf --previews <directory>`. Verify the expected physical page count, printed and logical labels, bookmark destinations and list page references. Inspect all extracted text and evaluate the document in its intended viewer. A visual report requires inspecting every rendered PNG at readable size.
+4. Review each page for clipping, tables and charts extending outside the content area, legibility, wrong sizing, overlap, broken diagrams, excess whitespace, orphaned headings and blank pages. Check typography and margins. Follow each type of navigation link for representative destination placement. Fix defects, regenerate and repeat the inspection.
+5. Record what was verified, what remains unverified, and the artifact paths or source revision. Preview generation is an intermediate step. Record visual inspection separately.

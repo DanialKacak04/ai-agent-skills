@@ -1,0 +1,109 @@
+{
+  "metadata": {
+    "title": "Engineering Lab Report",
+    "id": "SAMPLE-LAB-001",
+    "project": "Documentation skill acceptance suite",
+    "organization": "Example Engineering Laboratory",
+    "version": "0.1",
+    "status": "Draft",
+    "classification": "Sample • Internal",
+    "created": "2026-12-08",
+    "updated": "2026-12-08"
+  },
+  "sample": true,
+  "revisions": [
+    [
+      "0.1",
+      "2026-12-08",
+      "Initial synthetic draft for document pipeline verification."
+    ]
+  ],
+  "evidence": [
+    {
+      "id": "e-01",
+      "title": "lab-observations.txt",
+      "source": "Synthetic acceptance fixture",
+      "locator": "lab-observations.txt",
+      "timestamp": "2026-12-08T10:00:00+08:00"
+    }
+  ],
+  "sections": [
+    {
+      "id": "objective",
+      "title": "Objective",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Use a synthetic robotics bench fixture to demonstrate repeatability reporting for a commanded linear movement."
+        }
+      ]
+    },
+    {
+      "id": "setup",
+      "title": "Apparatus and method",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "The fixture specifies a 100 mm commanded travel. It supplies three illustrative position readings and no calibration certificate, instrument resolution or hardware revision."
+        }
+      ]
+    },
+    {
+      "id": "results",
+      "title": "Results and observations",
+      "blocks": [
+        {
+          "type": "table",
+          "id": "position-table",
+          "caption": "Simulated travel measurements",
+          "columns": [
+            "Trial",
+            "Travel (mm)",
+            "Deviation (mm)"
+          ],
+          "rows": [
+            [
+              "1",
+              "99",
+              "−1"
+            ],
+            [
+              "2",
+              "100",
+              "0"
+            ],
+            [
+              "3",
+              "101",
+              "+1"
+            ]
+          ]
+        },
+        {
+          "type": "finding",
+          "text": "The three example readings have an arithmetic mean of 100 mm and span 99–101 mm.",
+          "state": "verified",
+          "evidence": [
+            "e-01"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "uncertainty",
+      "title": "Uncertainty and conclusion",
+      "blocks": [
+        {
+          "type": "finding",
+          "text": "Measurement uncertainty and acceptance against a real tolerance cannot be established with the available fixture.",
+          "state": "unverified",
+          "evidence": []
+        },
+        {
+          "type": "paragraph",
+          "text": "A repeat session should record instrument resolution, calibration, environmental conditions and the acceptance threshold before any measurements are collected."
+        }
+      ]
+    }
+  ]
+}

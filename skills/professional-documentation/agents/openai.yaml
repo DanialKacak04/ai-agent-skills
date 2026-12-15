@@ -1,0 +1,4 @@
+interface:
+  display_name: "Professional Documentation"
+  short_description: "Generate and validate technical reports"
+  default_prompt: "Use $professional-documentation to produce an evidence-based technical report."

@@ -1,0 +1,39 @@
+{
+  "metadata": {
+    "title": "Technical Report",
+    "id": "SET-DOCUMENT-ID",
+    "project": "Not provided",
+    "organization": "Not provided",
+    "version": "0.1",
+    "status": "Draft",
+    "classification": "Not provided",
+    "created": "2000-01-01",
+    "updated": "2000-01-01"
+  },
+  "sample": false,
+  "revisions": [],
+  "evidence": [],
+  "sections": [
+    {
+      "id": "scope",
+      "title": "Scope",
+      "blocks": [
+        {
+          "type": "paragraph",
+          "text": "Replace this with the documented purpose, scope, exclusions and evaluation method."
+        }
+      ]
+    },
+    {
+      "id": "findings",
+      "title": "Findings",
+      "blocks": [
+        {
+          "type": "finding",
+          "state": "unverified",
+          "text": "Evidence has not been provided."
+        }
+      ]
+    }
+  ]
+}

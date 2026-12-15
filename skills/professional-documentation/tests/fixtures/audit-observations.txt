@@ -1,0 +1,5 @@
+SYNTHETIC SAMPLE ONLY
+Timestamp: 2026-12-08T10:00:00+08:00
+Staging gateway: one application target.
+Path: Gateway → Application over HTTPS; Application → Database via SQL.
+CPU scenario: 25, 38, 61, 48, 34 percent. No timed restore record supplied.
