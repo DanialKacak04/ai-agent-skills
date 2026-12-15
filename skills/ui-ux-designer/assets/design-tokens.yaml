@@ -1,4 +1,42 @@
-# Starter role map. Bind aliases to existing project values for each theme or mode.
+# Illustrative values. Map logical dimensions to the project's units and type scaling.
+# Resolve aliases against shared primitives plus the selected theme's palette.
+type:
+  label: {size: 14, line-height: 20, weight: 600}
+  body: {size: 16, line-height: 24, weight: 400}
+  heading: {size: 24, line-height: 32, weight: 600}
+  data: {size: 16, line-height: 24, weight: 500, numerals: tabular}
+space: {xs: 4, sm: 8, md: 16, lg: 24, xl: 32}
+radius: {sm: 4, md: 8, lg: 16}
+# Inclusive minima for available container width in logical units.
+breakpoint: {compact: 0, medium: 640, expanded: 1024}
+shadow:
+  raised: {offset-x: 0, offset-y: 2, blur: 8, spread: 0, color: "{palette.depth.shadow}"}
+  floating: {offset-x: 0, offset-y: 8, blur: 24, spread: 0, color: "{palette.depth.shadow}"}
+depth:
+  base: {stack-order: 0}
+  raised: {stack-order: 1, shadow: "{shadow.raised}"}
+  floating: {stack-order: 2, shadow: "{shadow.floating}"}
+icon:
+  inline: {size: 16, stroke: 1.5}
+  control: {size: 24, stroke: 2}
+time: {short: 160, instant: 0} # Milliseconds
+
+themes:
+  light:
+    palette:
+      neutral: {canvas: "#FFFFFF", foreground: "#172330", elevated-edge: "#788696"}
+      brand: {action: "#153B63", on-action: "#FFFFFF"}
+      status: {danger: "#9D242B", on-danger: "#FFFFFF"}
+      focus: {outline: "#9D4500"}
+      depth: {shadow: "#17233040"}
+  dark:
+    palette:
+      neutral: {canvas: "#101820", foreground: "#F0F5FA", elevated-edge: "#8290A0"}
+      brand: {action: "#9DCEFF", on-action: "#102239"}
+      status: {danger: "#FFB4AA", on-danger: "#35110F"}
+      focus: {outline: "#FFB563"}
+      depth: {shadow: "#00000080"}
+
 semantic:
   color:
     surface: "{palette.neutral.canvas}"
@@ -8,13 +46,30 @@ semantic:
     danger-background: "{palette.status.danger}"
     danger-text: "{palette.status.on-danger}"
     focus-ring: "{palette.focus.outline}"
+    elevated-edge: "{palette.neutral.elevated-edge}"
   typography:
+    label: "{type.label}"
     body: "{type.body}"
     heading: "{type.heading}"
     data: "{type.data}"
   spacing:
-    related-items: "{space.compact}"
-    between-sections: "{space.large}"
+    related-items: "{space.sm}"
+    between-sections: "{space.lg}"
+  responsive:
+    stacked-start: "{breakpoint.compact}"
+    multi-column-start: "{breakpoint.medium}"
+    expanded-start: "{breakpoint.expanded}"
+  border-radius:
+    control: "{radius.sm}"
+    panel: "{radius.md}"
+    dialog: "{radius.lg}"
+  elevation:
+    page: "{depth.base}"
+    sticky-controls: "{depth.raised}"
+    popover: "{depth.floating}"
+  iconography:
+    inline: "{icon.inline}"
+    control: "{icon.control}"
   motion:
     feedback-duration: "{time.short}"
     reduced-feedback-duration: "{time.instant}"
